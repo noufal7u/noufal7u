@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi there, I'm Nouf 
+A passionate Computer Science Graduate and Software Engineer focused on building efficient solutions, managing data, and exploring new tech stacks.
 
-<!--
-**noufal7u/noufal7u** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Technical Toolkit
+* Languages & Core: Java, Python, OOP, Data Structures & Algorithms
+* Data Management: SQL, DBMS
+* Tools & Frameworks: Git, GitHub, Mobile App Development
+* Management & Agile: Project Planning, Preparing for CAPM
 
-Here are some ideas to get you started:
+### Current Focus
+* Enhancing technical skills and diving deeper into diverse software solutions.
+* Preparing for the CAPM certification.
+* Seeking a training opportunity or an entry-level role to contribute and grow.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+*"Continuous learning is the minimum requirement for success in any field."*
